@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jaywardhan | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">
+      <span class="brand-dot"></span>
+      <span id="nav-name">Jaywardhan</span>
+    </div>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#hobbies">Hobbies</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="btn-icon" id="dark-toggle" title="Toggle Dark Mode">🌙</button>
+      <button class="btn-edit-panel" id="open-panel-btn">✏️ Edit</button>
+      <button class="hamburger" id="hamburger">☰</button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-circles">
+      <span class="circle c1"></span>
+      <span class="circle c2"></span>
+      <span class="circle c3"></span>
+    </div>
+    <div class="hero-content">
+      <div class="hero-avatar-wrap">
+        <img id="hero-avatar" src="https://api.dicebear.com/7.x/bottts/svg?seed=Jaywardhan" alt="Profile" class="hero-avatar" />
+      </div>
+      <p class="hero-greeting">👋 Hello, I'm</p>
+      <h1 class="hero-name" id="hero-name">Jaywardhan</h1>
+      <h2 class="hero-title">
+        <span id="typing-text"></span><span class="cursor">|</span>
+      </h2>
+      <p class="hero-tagline" id="hero-tagline">Building powerful Minecraft experiences, one plugin at a time.</p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn-primary">View Projects</a>
+        <a href="#contact" class="btn-outline">Contact Me</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section-title">About <span>Me</span></h2>
+      <div class="about-card glass-card">
+        <div class="about-icon">🧑‍💻</div>
+        <p id="about-text">Hello my name is Jaywardhan, I'm a professional developer of Minecraft plugins. I create custom Minecraft server systems, optimized plugins, gameplay mechanics, and advanced server features.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section class="section alt-bg" id="skills">
+    <div class="container">
+      <h2 class="section-title">My <span>Skills</span></h2>
+      <div class="skills-grid" id="skills-grid"></div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="section" id="projects">
+    <div class="container">
+      <h2 class="section-title">My <span>Projects</span></h2>
+      <div class="projects-grid" id="projects-grid"></div>
+    </div>
+  </section>
+
+  <!-- ===== HOBBIES ===== -->
+  <section class="section alt-bg" id="hobbies">
+    <div class="container">
+      <h2 class="section-title">My <span>Hobbies</span></h2>
+      <div class="hobbies-wrap" id="hobbies-wrap"></div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <h2 class="section-title">Get In <span>Touch</span></h2>
+      <div class="contact-grid" id="contact-grid"></div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <p>Designed &amp; Built by <strong id="footer-name">Jaywardhan</strong> &nbsp;|&nbsp; <span id="footer-year"></span></p>
+    <p class="footer-sub">Made with ❤️ using HTML, CSS &amp; JavaScript</p>
+  </footer>
+
+  <!-- ===== TOAST ===== -->
+  <div class="toast" id="toast"></div>
+
+  <!-- ===== EDIT PANEL OVERLAY ===== -->
+  <div class="panel-overlay" id="panel-overlay"></div>
+
+  <!-- ===== EDIT PANEL ===== -->
+  <aside class="edit-panel" id="edit-panel">
+    <div class="panel-header">
+      <h3>✏️ Edit Portfolio</h3>
+      <button class="panel-close" id="close-panel-btn">✕</button>
+    </div>
+
+    <div class="panel-body">
+
+      <!-- Identity -->
+      <div class="panel-section">
+        <h4>🪪 Identity</h4>
+        <label>Full Name</label>
+        <input type="text" id="p-name" placeholder="Your Name" />
+        <label>Title / Role</label>
+        <input type="text" id="p-title" placeholder="Your Title" />
+        <label>Tagline</label>
+        <input type="text" id="p-tagline" placeholder="Short tagline" />
+        <label>Profile Image URL</label>
+        <input type="url" id="p-avatar" placeholder="https://..." />
+      </div>
+
+      <!-- About -->
+      <div class="panel-section">
+        <h4>📝 About Me</h4>
+        <textarea id="p-about" rows="4" placeholder="Write about yourself..."></textarea>
+      </div>
+
+      <!-- Skills -->
+      <div class="panel-section">
+        <h4>⚡ Skills</h4>
+        <div class="tag-input-wrap">
+          <input type="text" id="p-skill-input" placeholder="Add skill &amp; press Enter" />
+          <button class="btn-add" id="p-skill-add">+</button>
+        </div>
+        <div class="tag-list" id="p-skills-list"></div>
+      </div>
+
+      <!-- Hobbies -->
+      <div class="panel-section">
+        <h4>🎮 Hobbies</h4>
+        <div class="tag-input-wrap">
+          <input type="text" id="p-hobby-input" placeholder="Add hobby &amp; press Enter" />
+          <button class="btn-add" id="p-hobby-add">+</button>
+        </div>
+        <div class="tag-list" id="p-hobbies-list"></div>
+      </div>
+
+      <!-- Projects -->
+      <div class="panel-section">
+        <h4>🚀 Projects</h4>
+        <div id="p-projects-list"></div>
+        <button class="btn-add-project" id="p-project-add">+ Add Project</button>
+      </div>
+
+      <!-- Contact -->
+      <div class="panel-section">
+        <h4>📬 Contact</h4>
+        <label>Email</label>
+        <input type="email" id="p-email" placeholder="you@email.com" />
+        <label>Discord</label>
+        <input type="text" id="p-discord" placeholder="username#0000" />
+        <label>GitHub</label>
+        <input type="text" id="p-github" placeholder="github.com/username" />
+      </div>
+
+      <!-- Actions -->
+      <div class="panel-actions">
+        <button class="btn-save" id="p-save">💾 Save Changes</button>
+        <button class="btn-reset" id="p-reset">🔄 Reset to Default</button>
+      </div>
+
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
